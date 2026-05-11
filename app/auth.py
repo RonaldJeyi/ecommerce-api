@@ -9,8 +9,7 @@ security = HTTPBasic()
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
 USERS = {
-    "ronald": pwd_context.hash("secret"),
-    "ania": pwd_context.hash("haslo123")
+    "ronald": pwd_context.hash("secret")
 }
 
 def verify_password(plain, hashed):
